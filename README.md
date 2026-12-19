@@ -154,7 +154,9 @@ python3 src/analyze.py trend sample/history --llm
 
 22 tests covering rules, config merging, trend slopes/projections,
 recurring errors, anomaly detection, the JSON schema, the CLI, and the HTTP
-API. CI runs them on Python 3.11 and 3.12 (`.github/workflows/tests.yml`).
+API.  A GitHub Actions workflow for Python 3.11/3.12 is included at
+`.github/workflows/tests.yml` (also copied to `docs/github-actions-tests.yml`
+for manual setup if your token lacks the `workflows` permission).
 
 ```bash
 python3 -m pytest tests/ -q

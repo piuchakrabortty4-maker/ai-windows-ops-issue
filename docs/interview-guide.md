@@ -41,8 +41,7 @@ matters, models where summarisation helps."
   so other tools can consume findings/trends/anomalies programmatically.
 - **HTTP API:** stdlib `http.server`, `GET /health`, `POST /analyze`,
   `POST /trend`, localhost by default, no auth (say so honestly).
-- **Engineering hygiene:** 22 pytest tests, GitHub Actions CI on Python
-  3.11/3.12, zero runtime dependencies, backwards-compatible CLI.
+- **Engineering hygiene:** 22 pytest tests, a GitHub Actions CI workflow for Python 3.11/3.12, zero runtime dependencies, backwards-compatible CLI.
 
 ## Questions you should be able to answer
 
