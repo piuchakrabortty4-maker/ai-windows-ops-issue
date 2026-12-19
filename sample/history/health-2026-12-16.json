@@ -1,0 +1,41 @@
+{
+  "hostname": "DEMO-SERVER-01",
+  "collected_at": "2026-12-16T07:30:00+05:30",
+  "cpu_percent": 48,
+  "memory_percent": 66,
+  "uptime_days": 110,
+  "disks": [
+    {
+      "drive": "C:",
+      "free_percent": 13.0
+    },
+    {
+      "drive": "D:",
+      "free_percent": 48
+    }
+  ],
+  "services": [
+    {
+      "name": "Spooler",
+      "status": "Running",
+      "expected_running": true
+    },
+    {
+      "name": "W32Time",
+      "status": "Running",
+      "expected_running": true
+    },
+    {
+      "name": "WinRM",
+      "status": "Running",
+      "expected_running": true
+    }
+  ],
+  "recent_errors": [
+    {
+      "source": "disk",
+      "event_id": 51,
+      "time": "2026-12-16T07:30:00+05:30"
+    }
+  ]
+}
